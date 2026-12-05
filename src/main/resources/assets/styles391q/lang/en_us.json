@@ -1,0 +1,15 @@
+{
+  "key.styles391q.open": "Open 391q Styles",
+  "key.category.styles391q.main": "391q Styles",
+  "screen.styles391q.title": "391q Styles",
+  "screen.styles391q.empty": "No styles found. Put style folders into: %s",
+  "screen.styles391q.vanilla": "Vanilla",
+  "screen.styles391q.category": "Category: %s",
+  "screen.styles391q.prev": "< Prev",
+  "screen.styles391q.next": "Next >",
+  "screen.styles391q.save_preset": "Save preset",
+  "screen.styles391q.load_preset": "Load preset: %s",
+  "screen.styles391q.no_preset": "none",
+  "screen.styles391q.reset": "Reset all",
+  "screen.styles391q.done": "Done"
+}

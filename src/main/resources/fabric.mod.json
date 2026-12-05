@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "styles391q",
+  "version": "${version}",
+  "name": "391q Styles",
+  "description": "In-game menu to switch texture styles per category (crystals, armor, tools, fire, sky ...), with favorites and presets.",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.styles391q.Styles391qClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

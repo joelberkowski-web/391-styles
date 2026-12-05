@@ -1,0 +1,15 @@
+{
+  "key.styles391q.open": "391q Styles öffnen",
+  "key.category.styles391q.main": "391q Styles",
+  "screen.styles391q.title": "391q Styles",
+  "screen.styles391q.empty": "Keine Styles gefunden. Lege Style-Ordner hier ab: %s",
+  "screen.styles391q.vanilla": "Vanilla",
+  "screen.styles391q.category": "Kategorie: %s",
+  "screen.styles391q.prev": "< Zurück",
+  "screen.styles391q.next": "Weiter >",
+  "screen.styles391q.save_preset": "Preset speichern",
+  "screen.styles391q.load_preset": "Preset laden: %s",
+  "screen.styles391q.no_preset": "keins",
+  "screen.styles391q.reset": "Alles zurücksetzen",
+  "screen.styles391q.done": "Fertig"
+}
